@@ -1,0 +1,15 @@
+# Svl
+
+I make spreadsheets, company data files and small Python tools.
+
+**[See everything on the website](https://svl550.github.io/awesome-automation-tools/)**
+
+| | |
+|---|---|
+| Spreadsheets | [Budget](https://svl.gumroad.com/l/budget-2027), [freelance](https://svl.gumroad.com/l/freelance-tracker), [online shop](https://svl.gumroad.com/l/shop-tracker) and [study](https://svl.gumroad.com/l/study-planner) templates for Excel and Google Sheets |
+| Company data | [4,530 software companies](https://svl.gumroad.com/l/gnmoo) and [817 AI companies](https://svl.gumroad.com/l/ai-companies-2026), each with a source link |
+| Free data | [500 software companies](https://www.kaggle.com/datasets/hesfjsq/global-saas-and-tech-startups-directory-2026) and [200 AI companies](https://www.kaggle.com/datasets/hesfjsq/ai-companies-by-country-and-year-2026) on Kaggle |
+| Free tools | [DevToolkit Pro](https://svl550.github.io/dev-tools-hub/), developer tools that run in your browser |
+| Python | [Nine tools with source code](https://svl.gumroad.com/l/qzpfma) |
+
+Store: [Gumroad](https://svl.gumroad.com) and [Ko-fi](https://ko-fi.com/svltools)
