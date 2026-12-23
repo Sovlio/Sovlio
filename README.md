@@ -6,7 +6,7 @@ I make a study app, spreadsheets, company data files and small Python tools.
 
 | | |
 |---|---|
-| Study app | [Mnémo Study](https://svl550.github.io/mnemo-study/) turns your courses into flashcards, quizzes and a study plan (Windows, 14-day free trial). [Version française](https://svl550.github.io/mnemo/) for medical students |
+| Study app | [Mnémo Study](https://svl550.github.io/mnemo-study/) turns your courses into flashcards, quizzes and a study plan (Windows, 7-day free trial). [Version française](https://svl550.github.io/mnemo/) for medical students |
 | Spreadsheets | [Budget](https://svl.gumroad.com/l/budget-2027), [freelance](https://svl.gumroad.com/l/freelance-tracker), [online shop](https://svl.gumroad.com/l/shop-tracker) and [study](https://svl.gumroad.com/l/study-planner) templates for Excel and Google Sheets |
 | Company data | [4,530 software companies](https://svl.gumroad.com/l/gnmoo) and [817 AI companies](https://svl.gumroad.com/l/ai-companies-2026), each with a source link |
 | Free data | [500 software companies](https://www.kaggle.com/datasets/hesfjsq/global-saas-and-tech-startups-directory-2026) and [200 AI companies](https://www.kaggle.com/datasets/hesfjsq/ai-companies-by-country-and-year-2026) on Kaggle |
