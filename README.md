@@ -2,13 +2,13 @@
 
 # Sovlio
 
-I make Windows apps and spreadsheets that do the boring part, for work and study.
+I make apps and spreadsheets that do the boring part, for work and study.
 
 **[See everything on the website](https://sovlio.github.io/awesome-automation-tools/)**
 
 | | |
 |---|---|
-| Study app | [Mnémo Study](https://sovlio.github.io/mnemo-study/) turns your courses into flashcards, quizzes and a study plan (Windows, 7-day free trial). [Version française](https://sovlio.github.io/mnemo/) for medical students |
+| Study app | [Mnémo Study](https://sovlio.github.io/mnemo-study/) turns your courses into flashcards, quizzes and a study plan (browser or Windows, 7-day free trial). [Version française](https://sovlio.github.io/mnemo/) for medical students |
 | Transcription | [Motamo](https://sovlio.github.io/motamo/) turns audio and video into text on your own Windows PC, offline (free to try) |
 | Spreadsheets | [Budget](https://svl.gumroad.com/l/budget-2027), [freelance](https://svl.gumroad.com/l/freelance-tracker), [online shop](https://svl.gumroad.com/l/shop-tracker) and [study](https://svl.gumroad.com/l/study-planner) templates for Excel and Google Sheets. In French: [achat-revente](https://svl.gumroad.com/l/suivi-achat-revente) and [micro-entreprise](https://svl.gumroad.com/l/suivi-micro-entreprise) |
 | Company data | [4,530 software companies](https://svl.gumroad.com/l/gnmoo) and [817 AI companies](https://svl.gumroad.com/l/ai-companies-2026), each with a source link |
